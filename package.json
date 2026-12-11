@@ -1,0 +1,14 @@
+{
+  "name": "communication-systems-simulator",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "Simulator"
+  ],
+  "scripts": {
+    "dev": "npm --prefix Simulator run dev",
+    "build": "npm --prefix Simulator run build",
+    "lint": "npm --prefix Simulator run lint",
+    "preview": "npm --prefix Simulator run preview"
+  }
+}

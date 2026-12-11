@@ -1,0 +1,6 @@
+{
+  "name": "Conventional AM & Envelope Detector Lab",
+  "description": "Interactive undergraduate communication systems simulator for Conventional Amplitude Modulation (AM) and discrete-time Diode-RC Envelope Detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
